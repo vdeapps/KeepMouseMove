@@ -1,4 +1,4 @@
-# mouse_move
+# KeepMouseMove
 
 Fait bouger la souris en continu, comme le ferait une main humaine, pour
 empêcher la mise en veille des écrans quand il n'y a plus d'activité.
@@ -42,13 +42,13 @@ echo $XDG_SESSION_TYPE
 
 ```bash
 git clone <URL du dépôt>
-cd mouse_move
+cd KeepMouseMove
 ```
 
 ## Utilisation
 
 ```bash
-python3 mouse_move.py
+python3 KeepMouseMove.py
 ```
 
 Arrêter avec `Ctrl+C`.
@@ -56,18 +56,18 @@ Arrêter avec `Ctrl+C`.
 Pour le laisser tourner sans garder le terminal ouvert :
 
 ```bash
-nohup python3 mouse_move.py >/dev/null 2>&1 &
+nohup python3 KeepMouseMove.py >/dev/null 2>&1 &
 ```
 
 et pour l'arrêter ensuite :
 
 ```bash
-pkill -f mouse_move.py
+pkill -f KeepMouseMove.py
 ```
 
 ## Réglages
 
-Les réglages sont des constantes en haut de `mouse_move.py` :
+Les réglages sont des constantes en haut de `KeepMouseMove.py` :
 
 | Constante   | Valeur par défaut | Rôle                                                        |
 | ----------- | ----------------- | ----------------------------------------------------------- |
