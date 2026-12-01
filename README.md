@@ -65,6 +65,32 @@ et pour l'arrêter ensuite :
 pkill -f KeepMouseMove.py
 ```
 
+## Exécutable autonome
+
+Pour obtenir un binaire qui se lance sans Python :
+
+```bash
+./build.sh
+```
+
+Le script installe PyInstaller dans un environnement virtuel local
+(`.build-venv`, il faut le paquet `python3-venv` et un accès à Internet), puis
+crée `dist/KeepMouseMove` (environ 8 Mo).
+
+```bash
+./dist/KeepMouseMove
+```
+
+Pour pouvoir taper `KeepMouseMove` depuis n'importe où :
+
+```bash
+cp dist/KeepMouseMove ~/.local/bin/
+```
+
+Le binaire vaut pour Linux x86-64 avec une session X11, sur un système au
+moins aussi récent que celui où il a été construit. Les réglages étant des
+constantes du script, il faut relancer `./build.sh` après les avoir modifiés.
+
 ## Réglages
 
 Les réglages sont des constantes en haut de `KeepMouseMove.py` :
